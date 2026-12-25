@@ -1,0 +1,157 @@
+{
+  "metrics": {
+    "n_test": 240,
+    "tn": 125,
+    "fp": 0,
+    "fn": 0,
+    "tp": 115,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.163042977055052,
+      "validation_loss": 0.17795601877400563,
+      "train_accuracy": 99.40476190476191,
+      "validation_accuracy": 99.16666666666667
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02594135751353458,
+      "validation_loss": 0.002387257835597138,
+      "train_accuracy": 99.52380952380952,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0004946303835903927,
+      "validation_loss": 0.0005536632561485201,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.00025485709965613327,
+      "validation_loss": 0.0002810464982540854,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.00016755310495625484,
+      "validation_loss": 0.00018252528391679256,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.00012786668848645106,
+      "validation_loss": 0.00013668858480705797,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00010565099457029673,
+      "validation_loss": 0.00011066121833307198,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 9.060097428128997e-05,
+      "validation_loss": 9.342650352745429e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 7.960121684325659e-05,
+      "validation_loss": 8.110207818781889e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 7.079378975567274e-05,
+      "validation_loss": 7.135513796629813e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 6.373914851550777e-05,
+      "validation_loss": 6.37348793838492e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 5.786051878852363e-05,
+      "validation_loss": 5.749808501066769e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 13,
+      "train_loss": 5.2844643257319377e-05,
+      "validation_loss": 5.225885010884947e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 14,
+      "train_loss": 4.853326420388943e-05,
+      "validation_loss": 4.77829558890321e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 4.478702745049355e-05,
+      "validation_loss": 4.39230196747045e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 16,
+      "train_loss": 4.132525857498807e-05,
+      "validation_loss": 4.0356712172866684e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 17,
+      "train_loss": 3.8357000463808264e-05,
+      "validation_loss": 3.734865154484424e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 18,
+      "train_loss": 3.572828146872037e-05,
+      "validation_loss": 3.469239594790912e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 19,
+      "train_loss": 3.336705222102084e-05,
+      "validation_loss": 3.2291018395691715e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    },
+    {
+      "epoch": 20,
+      "train_loss": 3.12478116810758e-05,
+      "validation_loss": 3.0164921983160795e-05,
+      "train_accuracy": 100.0,
+      "validation_accuracy": 100.0
+    }
+  ],
+  "note": "Synthetic-data experiment only; exact duplicate sequences exist across partitions."
+}
